@@ -1,0 +1,53 @@
+body {
+  display: flex;
+  justify-content: center;   /* Centraliza horizontalmente */
+  align-items: center;       /* Centraliza verticalmente */
+  height: 100vh;             /* Ocupa toda a altura da tela */
+  margin: 0;                 /* Remove margens padrão */
+  background: #f4f4f4;
+}
+
+.perfil {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 400px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;        /* Centraliza o texto dentro do card */
+}
+
+.button{
+padding: 20px 40px;
+margin: 10px
+border 5px
+}
+#bntCor{
+  background-color: #0078d7
+  color(srgb red green blue);
+}
+
+
+
+.perfil {
+  background: rgb(207, 207, 207);
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 400px;
+  margin: auto;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.perfil img {
+  width: 120px;
+  border-radius: 50%;
+}
+[contenteditable="true"]:focus {
+  outline: 2px solid #0078d7;
+  background: rgb(0, 0, 255);
+}
+.img{
+    image-rendering: auto;
+list-style: none;
+display: flex;
+justify-content: center;
+
+}
